@@ -1,0 +1,53 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  landing:
+    name: Landing (Node.js)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./dsh
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: dsh/package-lock.json
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run build
+
+  bot:
+    name: Bot (Python)
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./tg-bot
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+          cache-dependency-path: tg-bot/pyproject.toml
+      - run: pip install -e .[dev] 2>/dev/null || pip install -e .
+      - run: pip install ruff
+      - run: ruff check .
+      - run: python -m py_compile src/bot/main.py src/bot/config.py src/bot/db.py src/bot/handlers/user.py src/bot/handlers/admin.py
+
+  # Optional: deploy preview
+  # deploy-preview:
+  #   needs: [landing, bot]
+  #   if: github.event_name == 'pull_request'
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - name: Deploy to preview
+  #       run: echo "Add your preview deployment here"

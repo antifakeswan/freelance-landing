@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Atarax — разработка Telegram-ботов, Mini Apps, автоматизация за 2 недели. Оплата, админка, поддержка.">
+  <meta name="theme-color" content="#0d0d0d">
+
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/manrope/v13/xn7fYP0Z1jQ0VfhvWhia5oW5grL0.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/jetbrainsmono/v25/tDbD2o-flEEny0FZhsf21BUU2bpRwc0W0ZKznBn9-po.woff2">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Atarax — Telegram-боты и автоматизация за 2 недели">
+  <meta property="og:description" content="Сделаю бота с оплатой, админкой, поддержкой. 15 000+ пользователей у последнего заказчика.">
+  <meta property="og:image" content="https://example.com/og-image.jpg">
+  <meta property="og:url" content="https://example.com/">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Atarax — Telegram-боты и автоматизация за 2 недели">
+  <meta name="twitter:description" content="Сделаю бота с оплатой, админкой, поддержкой. 15 000+ пользователей у последнего заказчика.">
+
+  <title>Atarax — Telegram-боты, Mini Apps, автоматизация</title>
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+<body>
+  <header class="header" role="banner">
+    <nav class="nav container" aria-label="Основная навигация">
+      <a href="#hero" class="nav__logo" aria-label="На главную">
+        <span class="logo-text">Atar</span><span class="logo-star" aria-hidden="true">★</span><span class="logo-text">x Dev</span>
+      </a>
+      <ul class="nav__list">
+        <li><a href="#services" class="nav__link">Что делаю</a></li>
+        <li><a href="#cases" class="nav__link">Кейсы</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Обсудить в Telegram →</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="app">
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <h1 id="hero-title" class="hero__title">
+            <span class="hero__accent">Atar</span><span class="hero__star" aria-hidden="true">★</span><span class="hero__accent">x</span> — боты и автоматизация за 2 недели.<br>
+            Оплата, админка, поддержка — в комплекте.
+          </h1>
+          <p class="hero__subtitle">Последний проект — 15 000+ пользователей за месяц. Сделаю и ваш.</p>
+          <a href="#contact" class="btn btn--primary">Обсудить в Telegram →</a>
+        </div>
+
+        <div class="hero__artifact" aria-label="Пример работы бота в терминале">
+          <pre class="terminal" aria-hidden="true"><code><span class="term-prompt">$</span> <span class="term-cmd">deploy tg-bot-prod</span>
+<span class="term-out">Building image...</span> <span class="term-ok">✓</span>
+<span class="term-out">Pushing to registry...</span> <span class="term-ok">✓</span>
+<span class="term-out">Running migrations...</span> <span class="term-ok">✓</span>
+<span class="term-out">Starting containers...</span> <span class="term-ok">✓</span>
+<span class="term-out">Health check passed</span> <span class="term-ok">✓</span>
+<span class="term-prompt">$</span> <span class="term-cmd">curl -s https://api.telegram.org/bot<token>/getMe</span>
+<span class="term-json">{
+  "ok": true,
+  "result": {
+    "id": 123456789,
+    "username": "shop_bot",
+    "first_name": "Shop Bot"
+  }
+}</span>
+<span class="term-prompt">$</span> <span class="term-dim">_</span></code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="services-title" class="section-title">Что делаю</h2>
+          <p class="section-subtitle">Выбираю инструмент под задачу, не навязываю лишнее</p>
+        </header>
+
+        <dl class="services__list">
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">Telegram-бот «под ключ»</dt>
+              <dd class="service-row__desc">Бот, который принимает заказы, платит через ЮKassa/Stripe/Crypto, выдаёт доступ к контенту, уведомляет клиентов и даёт вам админку.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Клиент пишет боту → выбирает товар → оплаты картой или криптой → сразу получает доступ. Вы видите всё в админке: заказы, деньги, пользователи. Никакого ручного труда.</p>
+            </details>
+          </div>
+
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">Telegram Mini App</dt>
+              <dd class="service-row__desc">Приложение внутри Telegram: каталог, корзина, личный кабинет, дашборд. Работает на iOS/Android/Десктопе без установки.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Это сайт, который открывается прямо в Telegram. Пользователь не уходит в браузер — всё внутри чата. Идеально для магазинов, сервисов, курсов, квизов.</p>
+            </details>
+          </div>
+
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">Автоматизация лидов и воронок</dt>
+              <dd class="service-row__desc">Связываю формы, CRM, почту, Telegram. Лид падает в битрикс/amo/Google Таблицы → бот пишет клиенту → менеджер получает задачу.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Заявка с сайта сама летит в вашу CRM, бот сразу отвечает клиенту «принято, свяжемся за 5 минут», менеджер видит задачу. Ничего не теряется, никто не забывает.</p>
+            </details>
+          </div>
+
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">ИИ-ассистенты и RAG-боты</dt>
+              <dd class="service-row__desc">Бот, который знает вашу базу знаний: отвечает клиентам 24/7, ищет в документах, переводит на языки, эскалирует сложное к людям.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Загружаете PDF/доки/сайт → бот учится отвечать как ваш лучший менеджер. Клиент спрашивает «как оформить возврат?» → бот выдаёт точный ответ из инструкции за секунду.</p>
+            </details>
+          </div>
+
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">Discord-боты и серверы</dt>
+              <dd class="service-row__desc">Модерация, тикеты, голосовые роли, интеграции с играми/API, верификация, магазин ролей, аналитика активности.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Бот следит за порядком: банит спам, раздаёт роли за активность, создаёт приватные комнаты, показывает статистику. Админы не тратят время на рутину.</p>
+            </details>
+          </div>
+
+          <div class="service-row">
+            <div class="service-row__main">
+              <dt class="service-row__name">Интерактивные приглашения и лендинги</dt>
+              <dd class="service-row__desc">Анимированные открытки, RSVP-формы, паролли, таймеры, музыка. Для свадеб, ивентов, запусков продуктов.</dd>
+            </div>
+            <details class="service-row__details">
+              <summary class="service-row__summary">
+                <span>Что это значит простыми словами</span>
+                <span aria-hidden="true"></span>
+              </summary>
+              <p>Красивая страница-ссылка: гость открывает → видит анимацию → нажимает «Приду» → вы получаете список гостей. Работает на телефоне, не требует приложений.</p>
+            </details>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="cases" class="cases" aria-labelledby="cases-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="cases-title" class="section-title">Кейсы</h2>
+          <p class="section-subtitle">Реальные результаты заказчиков</p>
+        </header>
+
+        <article class="case">
+          <div class="case__metric">15 000+</div>
+          <div class="case__content">
+            <h3 class="case__title">Mini App магазин дополнений для игры</h3>
+            <p class="case__desc">Каталог 200+ товаров, корзина, оплата криптой и картой, личный кабинет с историей покупок, реферальная система. Админка для управления ассортиментом и рассылками.</p>
+            <div class="case__meta">
+              <span class="case__time">3 недели разработки</span>
+              <span class="case__stack">TypeScript, React, Node.js, PostgreSQL, Ton Connect</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case__metric">40%</div>
+          <div class="case__content">
+            <h3 class="case__title">Автоматизация воронки для EdTech-проекта</h3>
+            <p class="case__desc">Лид с лендинга → Bitrix24 → Telegram-бот приветствует и квалифицирует → задача менеджеру. Конверсия в звонок выросла с 18% до 40%, время реакции — под 2 минуты.</p>
+            <div class="case__meta">
+              <span class="case__time">2 недели разработки</span>
+              <span class="case__stack">Python, FastAPI, Bitrix REST, Aiogram 3</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case__metric">85%</div>
+          <div class="case__content">
+            <h3 class="case__title">ИИ-бот поддержки для SaaS-сервиса</h3>
+            <p class="case__desc">Бот обучен на 500+ страницах документации и тикетов. Закрывает 85% обращений без людей: настройка интеграций, биллинг, ошибки API. Сложное эскалирует в трекер.</p>
+            <div class="case__meta">
+              <span class="case__time">3 недели разработки</span>
+              <span class="case__stack">Python, LangChain, Qdrant, GPT-4o-mini, Aiogram 3</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <header class="section-header">
+          <h2 id="contact-title" class="section-title">Напишите мне</h2>
+          <p class="section-subtitle">Обсудим задачу за 15 минут — скажу срок и цену прямо в чате</p>
+        </header>
+
+        <nav class="contact__actions" aria-label="Способы связи">
+          <a href="https://t.me/z0d3jbr3td7bot" target="_blank" rel="noopener" class="contact-btn">
+            <span class="contact-btn__label">Написать в Telegram</span>
+            <span class="contact-btn__hint" aria-hidden="true">@z0d3jbr3td7bot</span>
+          </a>
+        </nav>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <p class="footer__copyright">© 2024 Atarax.</p>
+      <a href="/privacy.html" class="footer__privacy" style="font-size: var(--fs-step--2); color: var(--text-muted); transition: color 0.15s;">Политика конфиденциальности</a>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
